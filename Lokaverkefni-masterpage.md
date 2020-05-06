@@ -15,7 +15,8 @@
 ![](https://i.gyazo.com/e94b7885d19401876d3de92a77fac478.png)
 
 # Hluti 3
-## youtube linkar **BTW ég fann enga leið til að taka upp hljóðið í leiknum, vonandi er þetta nóg**
+## youtube linkar 
+**BTW ég fann enga leið til að taka upp hljóðið í leiknum, vonandi er þetta nóg**
 [prototype 3]()
 [challenge 3]()
 ### [release](https://github.com/sesseljabs/Leikjaforritun/releases/tag/hluti3)
