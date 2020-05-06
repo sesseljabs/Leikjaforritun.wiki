@@ -5,7 +5,7 @@
 [challenge 1](https://youtu.be/z6gRfBCrO2s)
 
 ### [release](https://github.com/sesseljabs/Leikjaforritun/releases/tag/hluti1)
-### [WebGL release]()
+### [WebGL release](https://sesseljabs.github.io/Leikjaforritun/web1/index.html)
 ### Öllum spurningum hefur verið svarað
 ![](https://i.gyazo.com/2b1054bdd7cab87f3bad85994cf344c2.png)
 
@@ -16,7 +16,7 @@
 [challenge 2](https://youtu.be/lqptpCpwJyU)
 
 ### [release](https://github.com/sesseljabs/Leikjaforritun/releases/tag/hluti2)
-### [WebGL release]()
+### [WebGL release](https://sesseljabs.github.io/Leikjaforritun/web2/index.html)
 ### Öllum spurningum hefur verið svarað
 ![](https://i.gyazo.com/e94b7885d19401876d3de92a77fac478.png)
 
@@ -29,6 +29,6 @@
 [challenge 3](https://youtu.be/JsuORdKEid0)
 
 ### [release](https://github.com/sesseljabs/Leikjaforritun/releases/tag/hluti3)
-### [WebGL release]()
+### [WebGL release](https://sesseljabs.github.io/Leikjaforritun/web3/index.html)
 ### Öllum spurningum hefur verið svarað
 ![](https://i.gyazo.com/ac185d74e41abce3251f681756b830b0.png)
