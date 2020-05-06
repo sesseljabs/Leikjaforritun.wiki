@@ -21,9 +21,10 @@
 # Hluti 3
 ## youtube linkar 
 **BTW ég fann enga leið til að taka upp hljóðið í leiknum, vonandi er þetta nóg**
-[prototype 3]()
 
-[challenge 3]()
+[prototype 3](https://youtu.be/EMNSJAqvjl4)
+
+[challenge 3](https://youtu.be/JsuORdKEid0)
 
 ### [release](https://github.com/sesseljabs/Leikjaforritun/releases/tag/hluti3)
 ### Öllum spurningum hefur verið svarað
